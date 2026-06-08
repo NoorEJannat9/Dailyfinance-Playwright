@@ -99,14 +99,14 @@ npx playwright show-report
 
 ## 📊 HTML Report Screenshot
 
-![Playwright HTML Report](https://drive.google.com/file/d/1rPJ17nTSaPg80W9pj2nBjhNEc8vYsrnt/view?usp=sharing)
+![Playwright HTML Report](./report-screenshot.png)
 
 ---
 
 ## 🎥 Automation Video
 
 The full automation process video is available here:
-👉 *(Add your video link here — Google Drive / YouTube)*
+👉 [Watch Full Automation Video](https://drive.google.com/file/d/1i5cXKJSfKyLfW5k4EutJ93ajM8EUQQ1m/view?usp=sharing)
 
 ---
 
