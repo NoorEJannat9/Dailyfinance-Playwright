@@ -99,7 +99,7 @@ npx playwright show-report
 
 ## 📊 HTML Report Screenshot
 
-![Playwright HTML Report](https://drive.google.com/file/d/1rPJ17nTSaPg80W9pj2nBjhNEc8vYsrnt/view?usp=drive_link)
+![Playwright HTML Report](https://drive.google.com/uc?export=view&id=1rPJ17nTSaPg80W9pj2nBjhNEc8vYsrnt)
 
 ---
 
